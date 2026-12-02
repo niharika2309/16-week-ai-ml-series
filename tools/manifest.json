@@ -641,5 +641,54 @@
     "title": "Week 13, Day 7 - Wrap-Up: Building Safer and More Reliable AI Systems",
     "date": "2026-11-25T01:41:11.703Z",
     "subscriberOnly": true
+  },
+  "226585633": {
+    "file": "14-week-14/day-1-how-is-ai-system-design.md",
+    "slug": "week-14-day-1-how-is-ai-system-design",
+    "title": "Week 14, Day 1 - How Is AI System Design Different from Traditional Software Design?",
+    "date": "2026-11-26T01:02:22.211Z",
+    "subscriberOnly": true
+  },
+  "226717071": {
+    "file": "14-week-14/day-2-which-tasks-should.md",
+    "slug": "week-14-day-2-which-tasks-should",
+    "title": "Week 14, Day 2 - Which Tasks Should Use AI, Rules, or Conventional Code?",
+    "date": "2026-11-27T00:19:39.301Z",
+    "subscriberOnly": true
+  },
+  "226851882": {
+    "file": "14-week-14/day-3-designing-ai-systems.md",
+    "slug": "week-14-day-3-designing-ai-systems",
+    "title": "Week 14, Day 3 – Designing AI Systems Around Uncertainty",
+    "date": "2026-11-28T01:00:35.830Z",
+    "subscriberOnly": true
+  },
+  "226952496": {
+    "file": "14-week-14/day-4-where-should-the-intelligence.md",
+    "slug": "week-14-day-4-where-should-the-intelligence",
+    "title": "Week 14, Day 4 – Where Should the Intelligence Live in an AI System?",
+    "date": "2026-11-28T20:22:33.822Z",
+    "subscriberOnly": true
+  },
+  "227076220": {
+    "file": "14-week-14/day-5-what-happens-when-an.md",
+    "slug": "week-14-day-5-what-happens-when-an",
+    "title": "Week 14, Day 5 - What happens when an AI system misunderstands something?",
+    "date": "2026-11-30T02:03:35.931Z",
+    "subscriberOnly": true
+  },
+  "227270694": {
+    "file": "14-week-14/day-6-what-happens-when-the.md",
+    "slug": "week-14-day-6-what-happens-when-the",
+    "title": "Week 14, Day 6 – What Happens When the AI Model You Depend On Changes?",
+    "date": "2026-11-30T23:44:42.073Z",
+    "subscriberOnly": true
+  },
+  "227450170": {
+    "file": "14-week-14/day-7-from-an-ai-model-to.md",
+    "slug": "week-14-day-7-from-an-ai-model-to",
+    "title": "Week 14, Day 7 – From an AI Model to a Complete AI System",
+    "date": "2026-12-02T02:08:14.072Z",
+    "subscriberOnly": true
   }
 }
