@@ -20,7 +20,7 @@ This book collects the full series: each article is a page, each week is a chapt
 - [**Week 11 — Agent Harnesses & MCP**](11-week-11/index.md)
 - [**Week 12 — LLMOps — Observability & Tracing**](12-week-12/index.md)
 - [**Week 13 — Guardrails, Hallucinations & AI Security**](13-week-13/index.md)
-- [**Week 14**](14-week-14/index.md)
+- [**Week 14 — AI System Design**](14-week-14/index.md)
 - [**Week 15**](15-week-15/index.md)
 
 > The series is ongoing — new weeks are added as they are published.
@@ -165,7 +165,7 @@ Enable [GitHub Pages](https://docs.github.com/en/pages) for this repo (source: `
 - Day 6 · [Your PDF Is Hiding Instructions: Securing AI Document Processing with OCR 🔒](13-week-13/day-6-your-pdf-is-hiding.md)
 - Day 7 · [Wrap-Up: Building Safer and More Reliable AI Systems 🔒](13-week-13/day-7-wrap-up-building-safer.md)
 
-**Week 14**
+**Week 14 — AI System Design**
 
 - Day 1 · [How Is AI System Design Different from Traditional Software Design? 🔒](14-week-14/day-1-how-is-ai-system-design.md)
 - Day 2 · [Which Tasks Should Use AI, Rules, or Conventional Code? 🔒](14-week-14/day-2-which-tasks-should.md)

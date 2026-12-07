@@ -51,6 +51,7 @@ const WEEK_THEMES = {
   11: 'Agent Harnesses & MCP',
   12: 'LLMOps — Observability & Tracing',
   13: 'Guardrails, Hallucinations & AI Security',
+  14: 'AI System Design',
 }
 
 // ---------------------------------------------------------------- helpers
