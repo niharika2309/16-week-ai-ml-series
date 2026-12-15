@@ -21,6 +21,8 @@ This book collects the full series: each article is a page, each week is a chapt
 - [**Week 12 — LLMOps — Observability & Tracing**](12-week-12/index.md)
 - [**Week 13 — Guardrails, Hallucinations & AI Security**](13-week-13/index.md)
 - [**Week 14 — AI System Design**](14-week-14/index.md)
+- [**Week 15**](15-week-15/index.md)
+- [**Week 16**](16-week-16/index.md)
 
 > The series is ongoing — new weeks are added as they are published.
 
@@ -173,6 +175,26 @@ Enable [GitHub Pages](https://docs.github.com/en/pages) for this repo (source: `
 - Day 5 · [What happens when an AI system misunderstands something? 🔒](14-week-14/day-5-what-happens-when-an.md)
 - Day 6 · [What Happens When the AI Model You Depend On Changes? 🔒](14-week-14/day-6-what-happens-when-the.md)
 - Day 7 · [From an AI Model to a Complete AI System 🔒](14-week-14/day-7-from-an-ai-model-to.md)
+
+**Week 15**
+
+- Day 1 · [Building a Personal AI Assistant 🔒](15-week-15/day-1-building-a-personal.md)
+- Day 2 · [Building an AI-Powered Weekend Planner 🔒](15-week-15/day-2-building-an-ai-powered.md)
+- Day 3 · [Building an AI Agent That Can Handle Product Returns 🔒](15-week-15/day-3-building-an-ai-agent.md)
+- Day 4 · [Building an AI Assistant That Understands Documents 🔒](15-week-15/day-4-building-an-ai-assistant.md)
+- Day 5 · [Building an AI-Powered Personal Learning Assistant 🔒](15-week-15/day-5-building-an-ai-powered.md)
+- Day 6 · [Building an AI-Powered Plant Care Assistant 🔒](15-week-15/day-6-building-an-ai-powered.md)
+- Day 7 · [Your AI Learning Journey, All in One Place! ❤️](15-week-15/day-7-your-ai-learning-journey.md)
+
+**Week 16**
+
+- Day 1 · [What if your private data never had to leave your laptop?](16-week-16/day-1-what-if-your-private.md)
+- Day 2 · [A Reading Journal That Writes Itself](16-week-16/day-2-a-reading-journal-that.md)
+- Day 3 · [Turn Your Random Thoughts Into Organized Tasks, Ideas, and Decisions with Local AI](16-week-16/day-3-turn-your-random-thoughts.md)
+- Day 4 · [What If AI Could Read Your Newsletters and Find What Matters?](16-week-16/day-4-what-if-ai-could-read.md)
+- Day 5 · [What If You Had a Research Assistant That Could Investigate Things for You?](16-week-16/day-5-what-if-you-had-a-research.md)
+- Day 6 · [Does Every Decision Your AI Agent Make Need a Large Language Model?](16-week-16/day-6-does-every-decision.md)
+- Day 7 · [That’s a Wrap! 16 Weeks of Understanding AI & Machine Learning](16-week-16/day-7-thats-a-wrap-16-weeks.md)
 
 ## Rebuilding after a new week is published
 
