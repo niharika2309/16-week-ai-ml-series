@@ -1,4 +1,4 @@
-# Week 15
+# Week 15 — Building AI Projects
 
 **7 lessons** — one concept each day.
 

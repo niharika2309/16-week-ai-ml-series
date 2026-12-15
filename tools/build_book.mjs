@@ -52,6 +52,8 @@ const WEEK_THEMES = {
   12: 'LLMOps — Observability & Tracing',
   13: 'Guardrails, Hallucinations & AI Security',
   14: 'AI System Design',
+  15: 'Building AI Projects',
+  16: 'Local & Private AI',
 }
 
 // ---------------------------------------------------------------- helpers

@@ -1,4 +1,4 @@
-# Week 16
+# Week 16 — Local & Private AI
 
 **7 lessons** — one concept each day.
 

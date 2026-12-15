@@ -21,8 +21,8 @@ This book collects the full series: each article is a page, each week is a chapt
 - [**Week 12 — LLMOps — Observability & Tracing**](12-week-12/index.md)
 - [**Week 13 — Guardrails, Hallucinations & AI Security**](13-week-13/index.md)
 - [**Week 14 — AI System Design**](14-week-14/index.md)
-- [**Week 15**](15-week-15/index.md)
-- [**Week 16**](16-week-16/index.md)
+- [**Week 15 — Building AI Projects**](15-week-15/index.md)
+- [**Week 16 — Local & Private AI**](16-week-16/index.md)
 
 > The series is ongoing — new weeks are added as they are published.
 
@@ -176,7 +176,7 @@ Enable [GitHub Pages](https://docs.github.com/en/pages) for this repo (source: `
 - Day 6 · [What Happens When the AI Model You Depend On Changes? 🔒](14-week-14/day-6-what-happens-when-the.md)
 - Day 7 · [From an AI Model to a Complete AI System 🔒](14-week-14/day-7-from-an-ai-model-to.md)
 
-**Week 15**
+**Week 15 — Building AI Projects**
 
 - Day 1 · [Building a Personal AI Assistant 🔒](15-week-15/day-1-building-a-personal.md)
 - Day 2 · [Building an AI-Powered Weekend Planner 🔒](15-week-15/day-2-building-an-ai-powered.md)
@@ -186,7 +186,7 @@ Enable [GitHub Pages](https://docs.github.com/en/pages) for this repo (source: `
 - Day 6 · [Building an AI-Powered Plant Care Assistant 🔒](15-week-15/day-6-building-an-ai-powered.md)
 - Day 7 · [Your AI Learning Journey, All in One Place! ❤️](15-week-15/day-7-your-ai-learning-journey.md)
 
-**Week 16**
+**Week 16 — Local & Private AI**
 
 - Day 1 · [What if your private data never had to leave your laptop?](16-week-16/day-1-what-if-your-private.md)
 - Day 2 · [A Reading Journal That Writes Itself](16-week-16/day-2-a-reading-journal-that.md)
